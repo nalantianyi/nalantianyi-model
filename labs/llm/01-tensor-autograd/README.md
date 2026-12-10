@@ -2,7 +2,7 @@
 
 > 目标：从空白实现 linear/softmax/cross_entropy/SGD，并训练一个 2 层 MLP 过拟合 XOR。
 >
-> 对应章节：<code>handbook/01-环境与心智模型.md</code>  
+> 对应教材：LLM 教材 · 阶段 0 · 02 张量 / 03 自动微分 / 04 训练循环  
 > 预计：2-3 小时
 
 ## 文件

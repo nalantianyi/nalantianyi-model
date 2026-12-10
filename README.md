@@ -1,5 +1,6 @@
 # nalantianyi-model
-自己手敲大模型，基于minimind的学习
+
+手敲 MiniMind 的实践仓：代码 + labs + tests + 深挖 + bug。概念与原理在教材仓 [LLM](../../LLM/README.md)。
 
 ## WSL 虚拟环境
 
@@ -39,17 +40,16 @@ python -c 'import torch; print(torch.__version__, torch.version.cuda); print(tor
 
 ## 从这里开始
 
-1. [00 如何学习](handbook/00-如何学习.md)
-2. [01 环境与心智模型](handbook/01-环境与心智模型.md)
-3. [Lab 01：Tensor → autograd → 训练循环](labs/llm/01-tensor-autograd/README.md)
+概念与原理在教材仓 [LLM](../../LLM/README.md)；本仓只放代码、练习、测试和该仓特有深挖。
+
+1. 学概念 → 教材仓 [LLM](../../LLM/README.md)（按 0→1→N 顺序读）
+2. 从空白练 → [labs/](labs/README.md)
+3. 真实代码对不对 → [tests/](tests/README.md)
+4. 符号在哪 → [docs/code-map.md](docs/code-map.md)
 
 ## 参考
 
-- [学习手册整体方案](docs/handbook-plan.md)：从 MiniMind 到 VL/Omni 的整体设计
-- [handbook 入口](handbook/README.md)：代码地图、进度
-- [docs/README.md](docs/README.md)：文档索引；旧稿与新入口的区分
-- [Transformer 主线](docs/concepts/transformer.md)：形状、RoPE、Attention/GQA、loss、generate
+- [Transformer 深挖](docs/concepts/transformer.md)：形状、RoPE、Attention/GQA、loss、generate
 - [数据与 Label Mask](docs/concepts/data.md)：Pretrain/SFT/DPO 的数据流
 - [LoRA](docs/concepts/lora.md)：低秩、merge、保存/加载
-- [Bug 清单](docs/bugs.md)：旧稿；bug 列表和概念提示
-- [旧自测答案](docs/answers.md)：旧 A-xx；新答案在 handbook/appendices
+- [Bug 清单](docs/bugs.md)：现状、概念、修复提示
